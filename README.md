@@ -18,7 +18,7 @@ software engineer & enthusiast. Co-founder at Aktau Market.
 ### core skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,go,react,nextjs,redux,tailwind,html,css,docker,git,sqlite,postgres" />
+  <img src="https://skillicons.dev/icons?i=js,ts,go,react,nextjs,redux,tailwind,html,css,docker,git,postgres" />
 </p>
 
 - **languages:** javascript · typescript · go · sql
