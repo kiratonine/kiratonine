@@ -23,8 +23,8 @@ software engineer & enthusiast. Co-founder at Aktau Market.
 
 - **languages:** javascript · typescript · go · sql
 - **frontend:** react · nextjs · redux · tanstackquery · tailwindcss · react-hook-form · zod
-- **backend:** node.js · express · rest apis
-- **databases:** sqlite · postgresql
+- **backend:** go · node.js · express · rest apis
+- **databases:** postgresql
 
 ---
 
